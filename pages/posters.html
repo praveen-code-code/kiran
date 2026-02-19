@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posters Showcase</title>
+
+<style>
+:root{
+    --bg:#121212;
+    --card:#181414;
+    --accent:#f4a261;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:var(--bg);
+    color:#fff;
+    font-family:Arial, sans-serif;
+}
+
+/* Back Button */
+.back-btn{
+    position:fixed;
+    top:16px;
+    left:16px;
+    padding:8px 16px;
+    background:#0d1b2a;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    z-index:100;
+}
+.back-btn:hover{
+    background:var(--accent);
+}
+
+/* Wrapper */
+.wrapper{
+    max-width:900px;
+    margin:80px auto 40px;
+    padding:0 16px;
+}
+
+/* Title */
+.title{
+    text-align:center;
+    font-size:clamp(22px,4vw,32px);
+    color:var(--accent);
+    margin-bottom:30px;
+}
+
+/* Poster Card */
+.poster-card{
+    background:var(--card);
+    border-radius:14px;
+    margin-bottom:20px;
+    overflow:hidden;
+}
+
+/* Poster Image Container */
+.poster-img{
+    width:100%;
+    background:#000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+}
+
+/* AUTO IMAGE SIZE ADJUST */
+.poster-img img{
+    width:100%;
+    height:auto;
+    max-height:90vh;
+    object-fit:contain;
+    cursor:zoom-in;
+}
+
+/* Poster Info */
+.poster-info{
+    padding:16px;
+}
+.poster-info h3{
+    font-size:18px;
+    color:var(--accent);
+}
+.poster-info p{
+    font-size:14px;
+    opacity:0.85;
+    margin-top:6px;
+    line-height:1.5;
+}
+
+/* Modal */
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.9);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:200;
+}
+.modal img{
+    max-width:95%;
+    max-height:95%;
+    object-fit:contain;
+    border-radius:12px;
+}
+.close{
+    position:absolute;
+    top:20px;
+    right:20px;
+    background:var(--accent);
+    color:#000;
+    border:none;
+    font-size:18px;
+    padding:6px 12px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* Mobile tweaks */
+@media(max-width:480px){
+    .poster-info h3{
+        font-size:16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<button class="back-btn" onclick="history.back()">Back</button>
+
+<div class="wrapper">
+
+<h1 class="title">Posters Showcase</h1>
+
+<!-- POSTER 1 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/aditay.jpg" alt="Poster 1">
+    </div>
+</div>
+
+<!-- POSTER 2 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/ammu 12 36.jpg" alt="Poster 2">
+    </div>
+</div>
+
+<!-- POSTER 3 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/BACK SIDE BROUCHER.gif" alt="Poster 3">
+    </div>
+</div>
+
+<!-- POSTER 4 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/camera for reent.png" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 5 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/devi 12 36.jpg" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 6 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/fact post.jpg" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 7 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/Flyer-A4-SideA jpge.jpg" alt="Poster 4">
+    </div>
+</div>
+
+<!-- POSTER 8 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/frame.jpg" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 9 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/front.jpg" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 10 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/ganapathii.png" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 11 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/geethu bdy.jpg" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 12 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/generated-image (5).png" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 13 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/inivitation.png" alt="Poster 4">
+    </div>
+</div>
+
+<!-- POSTER 14 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/Mohith photo frameee.jpg" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 15 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/Mohith photo frameee.jpg" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 11 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/murali 2222.png" alt="Poster 4">
+    </div>
+</div>
+<!-- POSTER 11 -->
+<div class="poster-card">
+    <div class="poster-img" onclick="openModal(this)">
+        <img src="posters/santosh.jpg" alt="Poster 4">
+    </div>
+</div>
+<!-- ADD UP TO 10 POSTERS SAME WAY -->
+
+</div>
+
+<!-- IMAGE MODAL -->
+<div class="modal" id="modal">
+    <button class="close" onclick="closeModal()">✕</button>
+    <img id="modalImg">
+</div>
+
+<script>
+function openModal(el){
+    document.getElementById("modalImg").src = el.querySelector("img").src;
+    document.getElementById("modal").style.display = "flex";
+}
+
+function closeModal(){
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
